@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swachhata Pakhwada 2025</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #e0f7fa, #b2ebf2);
+      color: #333;
+      overflow-x: hidden;
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Main Header Styling */
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.8);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      animation: fadeInDown 1s ease-out;
+      position: relative;
+      z-index: 2;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #00796b;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    /* Secondary Header Styling */
+    .sub-header {
+      text-align: center;
+      padding: 1.5rem;
+      background: rgba(255, 255, 255, 0.85);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      animation: fadeInDown 1.2s ease-out;
+      position: relative;
+      z-index: 2;
+      margin-bottom: 1rem;
+    }
+
+    .sub-header h2 {
+      font-size: 2rem;
+      color: #004d40;
+    }
+
+    /* Animation for Headers */
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Full-Page Wave Animation */
+    .wave-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .wave {
+      position: absolute;
+      top: 0;
+      width: 200%;
+      height: 100%;
+      background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 1200 1200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0,0V200c47.79,40,103.59,60,158,50,70.36-10,136.33-60,206.8-70C438.64,170,512.34,220,583,250c69.27,30,138.3,40,209.4,20,36.15-10,69.85-30,104.45-50C989.49,180,1113.64,190,1200,210V0Z" fill="rgba(0, 121, 107, 0.2)"/></svg>');
+      background-size: 50% 100%;
+      animation: waveMove 12s linear infinite;
+    }
+
+    .wave:nth-child(2) {
+      opacity: 0.4;
+      animation: waveMove 18s linear infinite;
+      background-position: 25% 0;
+    }
+
+    .wave:nth-child(3) {
+      opacity: 0.3;
+      animation: waveMove 15s linear infinite reverse;
+      background-position: 50% 0;
+    }
+
+    @keyframes waveMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Main Content */
+    main {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      position: relative;
+      z-index: 2;
+      flex: 1;
+    }
+
+    .upload-section {
+      margin: 2rem 0;
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+      animation: fadeIn 1s ease-out;
+      text-align: center;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .upload-box {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .upload-box .drive-link-btn {
+      display: inline-block;
+      padding: 1.2rem 2.5rem; /* Larger button size */
+      background: linear-gradient(45deg, #00796b, #00c4b4); /* Gradient background */
+      color: #fff;
+      text-decoration: none;
+      border-radius: 12px;
+      font-size: 1.4rem; /* Larger font size */
+      font-weight: bold;
+      transition: all 0.4s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      animation: pulse 2s infinite ease-in-out;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .upload-box .drive-link-btn:hover {
+      background: linear-gradient(45deg, #004d40, #0097a7);
+      transform: scale(1.15);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Pulse animation for buttons on load */
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    /* Click effect */
+    .upload-box .drive-link-btn:active {
+      transform: scale(0.95);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Footer Styling */
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.8);
+      box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1);
+      position: relative;
+      z-index: 2;
+      margin-top: auto;
+    }
+
+    footer p {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .sub-header h2 {
+        font-size: 1.5rem;
+      }
+
+      .upload-box .drive-link-btn {
+        padding: 1rem 2rem;
+        font-size: 1.2rem;
+      }
+
+      footer p {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wave-container">
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+  </div>
+  <header>
+    <h1>Swachhata Pakhwada 2025</h1>
+    <p>Celebrating Cleanliness and Sustainability</p>
+  </header>
+  <div class="sub-header">
+    <h2>Upload Image and Videos</h2>
+  </div>
+  <main>
+    <section class="upload-section" id="date-16-09-2025">
+      <div class="upload-box">
+        <a href="https://drive.google.com/drive/folders/13kpXgb3qZ6Hrjaa0r_d5d6zUZqV_n2KD?usp=sharing" target="_blank" class="drive-link-btn">Upload for 16-09-2025</a>
+      </div>
+    </section>
+    <section class="upload-section" id="date-19-09-2025">
+      <div class="upload-box">
+        <a href="https://drive.google.com/drive/folders/1K6dqRiDjFT4ii8gubFRL3D0Xj-A4CT8i?usp=sharing" target="_blank" class="drive-link-btn">Upload for 19-09-2025</a>
+      </div>
+    </section>
+    <section class="upload-section" id="date-21-09-2025">
+      <div class="upload-box">
+        <a href="https://drive.google.com/drive/folders/1Sjuu8GHqAENIUO2AH8_BEulNeLkgVwrF?usp=sharing" target="_blank" class="drive-link-btn">Upload for 21-09-2025</a>
+      </div>
+    </section>
+    <section class="upload-section" id="date-23-09-2025">
+      <div class="upload-box">
+        <a href="https://drive.google.com/drive/folders/15Ipgh4_i0lOxZhmlshp7VZU_99c7nKsD?usp=sharing" target="_blank" class="drive-link-btn">Upload for 23-09-2025</a>
+      </div>
+    </section>
+    <section class="upload-section" id="date-25-09-2025">
+      <div class="upload-box">
+        <a href="https://drive.google.com/drive/folders/1YKloH6pml91wTG7iHs9IxWI9D9XwoIrH?usp=sharing" target="_blank" class="drive-link-btn">Upload for 25-09-2025</a>
+      </div>
+    </section>
+    <section class="upload-section" id="date-26-09-2025">
+      <div class="upload-box">
+        <a href="https://drive.google.com/drive/folders/1Ltq1nB6_6i9yLqtMM987_suHWwy7pCzK?usp=sharing" target="_blank" class="drive-link-btn">Upload for 26-09-2025</a>
+      </div>
+    </section>
+    <section class="upload-section" id="date-27-09-2025">
+      <div class="upload-box">
+        <a href="https://drive.google.com/drive/folders/1YV3GP_aVmy8cvzTUtA-atyuLtrzVK2Sm?usp=sharing" target="_blank" class="drive-link-btn">Upload for 27-09-2025</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Developed by Ankush</p>
+  </footer>
+</body>
+</html>
